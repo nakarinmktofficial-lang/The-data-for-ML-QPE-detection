@@ -1,6 +1,6 @@
 # Machine Learning Constraints on Low-Amplitude Quasi-Periodic Eruptions in AGN
 
-This repository contains the Python code, Jupyter Notebooks, and observational data used in the paper: "Machine Learning Constraints on Low-Amplitude Quasi-Periodic Eruptions in AGN" (Under revision in *The Astronomical Journal*).
+This repository contains the Python code, Jupyter Notebooks, and observational data used in the paper: "Machine Learning Constraints on Low-Amplitude Quasi-Periodic Eruptions in AGN" (submitted to *The Astronomical Journal*).
 
 ## Authors
 
