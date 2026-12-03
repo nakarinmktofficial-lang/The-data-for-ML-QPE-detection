@@ -20,6 +20,17 @@ Note - ....
 * `RF.pkl`: Contains the trained Random Forest classifier exported from `Pipeline 1.ipynb` for QPE detection.
 * `CNN.pkl`: Contains the trained Convolutional Neural Network regressor exported from `Pipeline 2.ipynb` for peak time prediction.
 
+### Observation Data
+
+The `Ob_data/` directory contains five *XMM-Newton* EPIC-pn light curves (0.2–2.0 keV) of GSN 069 used to evaluate overall pipeline performance:
+
+- `0823680101_PN_source_lc_200_2000eV.fits`
+- `0831790701_PN_source_lc_200_2000eV.fits`
+- `0851180401_PN_source_lc_200_2000eV.fits`
+- `0864330101_PN_source_lc_200_2000eV.fits`
+- `0913990201_PN_source_lc_200_2000eV.fits`
+
+
 ## System Requirements and Dependencies
 
 
