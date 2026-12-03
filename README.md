@@ -29,9 +29,22 @@ The `Ob_data/` directory contains five *XMM-Newton* EPIC-pn light curves (0.2–
 - `0851180401_PN_source_lc_200_2000eV.fits`
 - `0864330101_PN_source_lc_200_2000eV.fits`
 - `0913990201_PN_source_lc_200_2000eV.fits`
-
-
 ## System Requirements and Dependencies
 
+To run these notebooks, you will need Python 3.x and the following core libraries installed:
+
+- `astropy`
+- `joblib`
+- `matplotlib`
+- `numpy`
+- `pandas`
+- `scikit-learn`
+- `shap`
+- `stingray`
+- `tensorflow`
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 
