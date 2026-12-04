@@ -11,11 +11,12 @@ This repository contains the Python code, Jupyter Notebooks, and observational d
 ## Repository Contents
 
 ### Jupyter Notebooks
-* `Pipeline 1.ipynb`: Executes the complete Pipeline 1 workflow, including synthetic QPE light curve generation, features calculation, Random Forest model training, and SHAP feature importance calculations.
+* `Pipeline 1.ipynb`: Executes the complete Pipeline 1 workflow, including synthetic QPE light curve generation, feature calculation, Random Forest model training, and SHAP feature importance calculations.
 * `Pipeline 2.ipynb`: Executes the complete Pipeline 2 workflow, including synthetic QPE light curve generation, the construction of the CNN model, and the comprehensive training process.
 * `Model deployment.ipynb`: Deploys the machine learning models trained in `Pipeline 1.ipynb` and `Pipeline 2.ipynb`, demonstrating their application on actual observational datasets.
 
-Note - ....
+**Note:** All synthetic light curves are simulated directly inside `Pipeline 1.ipynb` and `Pipeline 2.ipynb`; no pre-generated synthetic data files are stored in the repository.
+
 ### Trained model files
 * `RF.pkl`: Contains the trained Random Forest classifier exported from `Pipeline 1.ipynb` for QPE detection.
 * `CNN.pkl`: Contains the trained Convolutional Neural Network regressor exported from `Pipeline 2.ipynb` for peak time prediction.
