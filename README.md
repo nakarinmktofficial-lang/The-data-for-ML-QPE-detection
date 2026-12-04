@@ -46,6 +46,6 @@ To run these notebooks, you will need Python 3.x and the following core librarie
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is dedicated to the public domain under the **CC0 1.0 Universal (CC0 1.0) Public Domain Dedication** — see the [LICENSE](LICENSE) file for details.
 
 
