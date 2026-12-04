@@ -11,7 +11,7 @@ This repository contains the Python code, Jupyter Notebooks, and observational d
 ## Repository Contents
 
 ### Jupyter Notebooks
-* `Pipeline 1.ipynb`: Executes the complete Pipeline 1 workflow, including synthetic QPE light curve generation, feature calculation, Random Forest model training, and SHAP feature importance calculations.
+* `Pipeline 1.ipynb`: Executes the complete Pipeline 1 workflow, including synthetic QPE light curve generation, feature calculation and Random Forest model training.
 * `Pipeline 2.ipynb`: Executes the complete Pipeline 2 workflow, including synthetic QPE light curve generation, the construction of the CNN model, and the comprehensive training process.
 * `Model deployment.ipynb`: Deploys the machine learning models trained in `Pipeline 1.ipynb` and `Pipeline 2.ipynb`, demonstrating their application on actual observational datasets.
 
@@ -31,6 +31,7 @@ The `Ob_data/` directory contains five *XMM-Newton* EPIC-pn light curves (0.2–
 - `0851180401_PN_source_lc_200_2000eV.fits`
 - `0864330101_PN_source_lc_200_2000eV.fits`
 - `0913990201_PN_source_lc_200_2000eV.fits`
+
 ## System Requirements and Dependencies
 
 To run these notebooks, you will need Python 3.x and the following core libraries installed:
