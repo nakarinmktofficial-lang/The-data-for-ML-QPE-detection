@@ -38,6 +38,7 @@ To run these notebooks, you will need Python 3.x and the following core librarie
 - `matplotlib`
 - `numpy`
 - `pandas`
+- `pickle`
 - `scikit-learn`
 - `shap`
 - `stingray`
