@@ -18,8 +18,9 @@ This repository contains the Python code, Jupyter Notebooks, and observational d
 **Note -** All synthetic light curves are simulated directly inside `Pipeline 1.ipynb` and `Pipeline 2.ipynb`; no pre-generated synthetic data files are stored in the repository.
 
 ### Trained model files
-* `RF.pkl`: Contains the trained Random Forest classifier exported from `Pipeline 1.ipynb` for QPE detection.
-* `CNN.pkl`: Contains the trained Convolutional Neural Network regressor exported from `Pipeline 2.ipynb` for peak time prediction.
+- `RF.pkl`: Contains the trained Random Forest classifier exported from `Pipeline 1.ipynb` for QPE detection.
+- `Minmax_scaler.pkl`: Contains the fitted Min-Max scaler exported from `Pipeline 1.ipynb`, used to scale observational data consistently with the synthetic training data.
+- `CNN.pkl`: Contains the trained Convolutional Neural Network regressor exported from `Pipeline 2.ipynb` for peak time prediction.
 
 ### Observation Data
 
